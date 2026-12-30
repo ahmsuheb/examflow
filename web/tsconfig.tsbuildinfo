@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/api.ts","./src/main.tsx","./src/types.ts","./src/components/analyticsview.tsx","./src/components/authview.tsx","./src/components/createexammodal.tsx","./src/components/omrgeneratormodal.tsx","./src/components/scanpaperview.tsx","./src/components/takeexamview.tsx"],"version":"5.9.3"}

@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env
+backend/.env
+backend/data/
+web/dist/
+mobile/build/
+mobile/.dart_tool/
+mobile/android/key.properties
+mobile/android/app/*.jks
+.DS_Store
